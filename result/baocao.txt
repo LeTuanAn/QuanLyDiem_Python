@@ -1,0 +1,19 @@
+========== BAO CAO QUAN LY DIEM ==========
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 8.75
+
+SINH VIEN DAT KET QUA CAO NHAT:
+Ma sinh vien: SV02
+Ho ten: Tran Binh
+Diem Python: 9.00
+Diem CSDL: 8.50
+Diem trung binh: 8.75
+Xep loai: Gioi
+------------------------------------------
+Ma sinh vien: SV05
+Ho ten: Hoang Giang
+Diem Python: 8.50
+Diem CSDL: 9.00
+Diem trung binh: 8.75
+Xep loai: Gioi
+------------------------------------------
