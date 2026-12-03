@@ -158,6 +158,6 @@ bash
 cat result/baocao.txt
 
 8. Thong tin tac gia
-Ho va ten: Nguyen Anh Huy
-Ma sinh vien: 2400037
+Ho va ten: Le Tuan An
+Ma sinh vien: 2400717
 Lop: K4828_CNTT1
